@@ -191,6 +191,7 @@ These are some resources I've gathered while trying to learn V8 internals (with 
 - [[2026/04/13] - CVE-2026-7346: Bypass of PreventInfiniteLoops via flawed LoopAnalysis leads to OOB GPU memory access](https://issues.chromium.org/issues/502206907)
 - [[2026/04/14] - CVE-2026-14061: WebGPU timestamp quantization bypass on hardware with 1ns timestamp period](https://issues.chromium.org/issues/502434484)
 - [[2026/04/15] - WebKit's CVE-2024-23222 (Cassowary)](https://github.com/califio/publications/blob/main/MADBugs/coruna/Stage1-writeup.md)
+- [[2026/05/01] - CVE-2026-79069: Memory corruption in MSLCompilerService during WGSL compilation](https://issues.chromium.org/issues/508638064)
 - [[2026/05/14] - CVE-2026-13776: Potential command stream desynchronization in Dawn via transient OOM in ExecuteBundles](https://issues.chromium.org/issues/513012139)
 - [[2026/05/26] - CVE-2026-14417: Potential command stream desynchronization in CommandEncoder::APIWriteBuffer under transient OOM](https://issues.chromium.org/issues/516649133)
 - [[2026/05/27] - CVE-2026-14420: Bypass of Dawn's SSBO robustness checks via stage-filtering mismatch in OpenGL backend](https://issues.chromium.org/issues/517031505)
